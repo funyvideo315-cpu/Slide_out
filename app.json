@@ -1,9 +1,9 @@
 {
-  "appName": "Color Sort Mania",
-  "packageId": "com.yourname.colorsort",
+  "appName": "slide out", 
+  "packageId": "com.foolhot300.slide out",
   "versionCode": 1,
   "versionName": "1.0.0",
-  "backgroundColor": "#0E1330",
+  "backgroundColor": "#F5ECD6",
   "privacyUrl": "",
   "configUrl": ""
 }
